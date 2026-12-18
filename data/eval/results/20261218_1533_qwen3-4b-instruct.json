@@ -1,0 +1,180 @@
+{
+  "model": "qwen3:4b-instruct",
+  "tarih": "20261218_1533",
+  "sonuclar": [
+    {
+      "soru": "Açık rıza nedir?",
+      "arama_ok": true,
+      "bulunan": [
+        3,
+        5,
+        8
+      ],
+      "cevap_ok": true,
+      "eksik": [],
+      "yasak": [],
+      "sure_sn": 28.8,
+      "cevap": "Cevap: Açık rıza, belirli bir konuya ilişkin, bilgilendirilmeye dayanan ve özgür iradeyle açıklanan rızadır. Bu, kişisel verilerin işlenmesi için gerekli olan bir temel ilke olup, bireyin bilgi sahibi olup, kendi iradesiyle onay vermesi anlamına gelir. Bu kavram, kişisel verilerin işlenmesinin yasal olarak kabul edilmesi için şarttır. Kanun, açık rıza olmadan kişisel verilerin işlenmesinin yasak olduğunu belirtmektedir.\nDayanak: Madde 3",
+      "dogrulama_karari": true,
+      "dogrulama_sorunlari": [],
+      "dogrulanmis_ok": true,
+      "dogrulanmis_cevap": "Cevap: Açık rıza, belirli bir konuya ilişkin, bilgilendirilmeye dayanan ve özgür iradeyle açıklanan rızadır. Bu, kişisel verilerin işlenmesi için gerekli olan bir temel ilke olup, bireyin bilgi sahibi olup, kendi iradesiyle onay vermesi anlamına gelir. Bu kavram, kişisel verilerin işlenmesinin yasal olarak kabul edilmesi için şarttır. Kanun, açık rıza olmadan kişisel verilerin işlenmesinin yasak olduğunu belirtmektedir.\nDayanak: Madde 3",
+      "dogrulama_sure_sn": 11.1
+    },
+    {
+      "soru": "Hassas verileri nasıl işleyebilirim?",
+      "arama_ok": true,
+      "bulunan": [
+        6,
+        4,
+        5
+      ],
+      "cevap_ok": true,
+      "eksik": [],
+      "yasak": [],
+      "sure_sn": 21.3,
+      "cevap": "Cevap: Hassas verilerin işlenmesi, kanunun belirlediği özel şartlara bağlıdır. Bu şartlar arasında, kişinin açık rızası, kanunlarda öngörülmesi, hayat veya beden bütünlüğünün korunması, hukuki yükümlülüklerin yerine getirilmesi, sağlık hizmetlerinin yürütülmesi, iş veya sosyal hizmetlerde gerekli olması gibi durumlar yer alır. Ayrıca, veri işlenmesi, ilgili kişinin alenileştirdiği verilere uygun olmalı ve meşruiyeti olan bir amaçla sınırlı olmalıdır. Bu durumlar, Kanunun Madde 6 ve Madde 5’te detaylı olarak belirtilmiştir.\nDayanak: Madde 6, Madde 5, Madde 4",
+      "dogrulama_karari": null,
+      "dogrulama_sorunlari": [
+        "(doğrulayıcı geçerli JSON üretemedi)"
+      ],
+      "dogrulanmis_ok": true,
+      "dogrulanmis_cevap": "Cevap: Hassas verilerin işlenmesi, kanunun belirlediği özel şartlara bağlıdır. Bu şartlar arasında, kişinin açık rızası, kanunlarda öngörülmesi, hayat veya beden bütünlüğünün korunması, hukuki yükümlülüklerin yerine getirilmesi, sağlık hizmetlerinin yürütülmesi, iş veya sosyal hizmetlerde gerekli olması gibi durumlar yer alır. Ayrıca, veri işlenmesi, ilgili kişinin alenileştirdiği verilere uygun olmalı ve meşruiyeti olan bir amaçla sınırlı olmalıdır. Bu durumlar, Kanunun Madde 6 ve Madde 5’te detaylı olarak belirtilmiştir.\nDayanak: Madde 6, Madde 5, Madde 4",
+      "dogrulama_sure_sn": 40.6
+    },
+    {
+      "soru": "Kişisel verileri yurt dışına gönderebilir miyim?",
+      "arama_ok": true,
+      "bulunan": [
+        9,
+        8,
+        6
+      ],
+      "cevap_ok": true,
+      "eksik": [],
+      "yasak": [],
+      "sure_sn": 31.3,
+      "cevap": "Cevap: Evet, kişisel verilerin yurt dışına aktarılabilmesi için belirtilen şartlardan birinin var olması gerekir. Bu şartlar arasında, aktarımın yapılacağı ülkenin Türkiye ile kişisel veri aktarımına ilişkin karşılıklılık durumu, yeterli veri koruma kurumu varlığı, uluslararası sözleşmeler ve uygun güvencelerin sağlanması yer alır. Ayrıca, yeterlilik kararı bulunmazsa, 5. ve 6. maddelerde belirtilen şartlardan birinin varlığı ve ilgili kişinin rızası gibi hususlar dikkate alınır. Ancak özel nitelikli verilerin işlenmesi yasaktır, bu durumda yalnızca belirtilen istisnalar dışında rızası veya hukuki gerekliliklerle aktarılabilir.\nDayanak: Madde 9, Madde 8, Madde 6",
+      "dogrulama_karari": null,
+      "dogrulama_sorunlari": [
+        "(doğrulayıcı geçerli JSON üretemedi)"
+      ],
+      "dogrulanmis_ok": true,
+      "dogrulanmis_cevap": "Cevap: Evet, kişisel verilerin yurt dışına aktarılabilmesi için belirtilen şartlardan birinin var olması gerekir. Bu şartlar arasında, aktarımın yapılacağı ülkenin Türkiye ile kişisel veri aktarımına ilişkin karşılıklılık durumu, yeterli veri koruma kurumu varlığı, uluslararası sözleşmeler ve uygun güvencelerin sağlanması yer alır. Ayrıca, yeterlilik kararı bulunmazsa, 5. ve 6. maddelerde belirtilen şartlardan birinin varlığı ve ilgili kişinin rızası gibi hususlar dikkate alınır. Ancak özel nitelikli verilerin işlenmesi yasaktır, bu durumda yalnızca belirtilen istisnalar dışında rızası veya hukuki gerekliliklerle aktarılabilir.\nDayanak: Madde 9, Madde 8, Madde 6",
+      "dogrulama_sure_sn": 60.0
+    },
+    {
+      "soru": "Verilerim sızdırılırsa şirkete ne ceza verilir?",
+      "arama_ok": true,
+      "bulunan": [
+        18,
+        9,
+        17
+      ],
+      "cevap_ok": false,
+      "eksik": [
+        "15.000"
+      ],
+      "yasak": [],
+      "sure_sn": 30.3,
+      "cevap": "Cevap: Veriler sızdırılırsa, şirketin belirtilen yükümlülüklerini yerine getirmemesi durumunda idari para cezası verilir. Bu ceza, 18. maddeye göre, veri sorumlulukları yerine getirilmeyenlere 5.000 TL'den 1.000.000 TL'ye kadar uygulanır. Örneğin, veri sorumlulukları veya veri güvenliği yükümlülükleri ihlal edilirse, bu ceza uygulanır. Bu ceza, veri işleyen gerçek veya tüzel kişiler için de geçerlidir. Ancak, veri sızdırılması durumunda doğrudan suçla ilgili ceza, 17. maddeye göre Türk Ceza Kanunu'na dayanır.\nDayanak: Madde 18, Madde 17",
+      "dogrulama_karari": null,
+      "dogrulama_sorunlari": [
+        "(doğrulayıcı geçerli JSON üretemedi)"
+      ],
+      "dogrulanmis_ok": false,
+      "dogrulanmis_cevap": "Cevap: Veriler sızdırılırsa, şirketin belirtilen yükümlülüklerini yerine getirmemesi durumunda idari para cezası verilir. Bu ceza, 18. maddeye göre, veri sorumlulukları yerine getirilmeyenlere 5.000 TL'den 1.000.000 TL'ye kadar uygulanır. Örneğin, veri sorumlulukları veya veri güvenliği yükümlülükleri ihlal edilirse, bu ceza uygulanır. Bu ceza, veri işleyen gerçek veya tüzel kişiler için de geçerlidir. Ancak, veri sızdırılması durumunda doğrudan suçla ilgili ceza, 17. maddeye göre Türk Ceza Kanunu'na dayanır.\nDayanak: Madde 18, Madde 17",
+      "dogrulama_sure_sn": 58.8
+    },
+    {
+      "soru": "Çalışanımın verilerini ne kadar süre saklayabilirim?",
+      "arama_ok": true,
+      "bulunan": [
+        4,
+        6
+      ],
+      "cevap_ok": true,
+      "eksik": [],
+      "yasak": [],
+      "sure_sn": 17.5,
+      "cevap": "Cevap: Çalışanın verilerini, işlendiği amaçla bağlantılı, sınırlı ve ölçülü olacak şekilde saklamalısınız. Bu süre, işlendiği amaç için gerekli olan süre kadar olmalıdır. Kanun, verilerin işlendiği amaçla sınırlı ve ölçülü olma ilkesine dayanır ve bu ilke doğrultusunda verilerin saklanması, gerekli olan süreye kadar olmalıdır. Verilerin saklanması, işlendiği amaçla sınırlı olmak zorunda ve bu amaçla ilgili olarak belirlenen süre kadar olmalıdır.\nDayanak: Madde 4",
+      "dogrulama_karari": null,
+      "dogrulama_sorunlari": [
+        "(doğrulayıcı geçerli JSON üretemedi)"
+      ],
+      "dogrulanmis_ok": true,
+      "dogrulanmis_cevap": "Cevap: Çalışanın verilerini, işlendiği amaçla bağlantılı, sınırlı ve ölçülü olacak şekilde saklamalısınız. Bu süre, işlendiği amaç için gerekli olan süre kadar olmalıdır. Kanun, verilerin işlendiği amaçla sınırlı ve ölçülü olma ilkesine dayanır ve bu ilke doğrultusunda verilerin saklanması, gerekli olan süreye kadar olmalıdır. Verilerin saklanması, işlendiği amaçla sınırlı olmak zorunda ve bu amaçla ilgili olarak belirlenen süre kadar olmalıdır.\nDayanak: Madde 4",
+      "dogrulama_sure_sn": 42.9
+    },
+    {
+      "soru": "Eski çalışanım verilerinin silinmesini istiyor, silmek zorunda mıyım?",
+      "arama_ok": true,
+      "bulunan": [
+        7,
+        11,
+        6
+      ],
+      "cevap_ok": true,
+      "eksik": [],
+      "yasak": [],
+      "sure_sn": 20.9,
+      "cevap": "Cevap: Eski çalışanınızın verilerinin silinmesini istemesi durumunda, veri sorumlusu, bu isteğin doğruluğunu ve kanunun 7. maddesine göre değerlendirerek silme işlemi yapmak zorunda değildir. Ancak, işlenmesi gereken sebeplerin ortadan kalkması hâlinde, kişisel verilerin silinmesi, yok edilmesi veya anonim hâle getirilmesi, veri sorumlusunun yapması gereken bir işlem olur. Bu durumda, veri sorumlusu, ilgili kişinin talebi üzerine verilerin silinmesini ya da yok edilmesini yapmak zorundadır. Bu işlem, 7. maddeye göre yasal olarak belirlenmiş bir haktır ve veri sorumlusu bu hakkın uygulanmasını sağlamalıdır.\nDayanak: Madde 7",
+      "dogrulama_karari": false,
+      "dogrulama_sorunlari": [
+        "Veri sorumlusu 'zorunda değil' demek yerine, kanun 7. maddesine göre 'zorunda' olması gerektiği için 'zorunda değil' ifadesi yanlış aktarılmıştır.",
+        "Cevap, 'işlenmesi gereken sebeplerin ortadan kalkması hâlinde' durumunu belirtirken, bu durumda silme zorunluluğu var olduğunu doğrudan ifade etmez ve bu önemli bir hüküm eksik olarak aktarılmıştır.",
+        "Cevap, 'doğruluğunu değerlendirerek' ifadesi, 7. maddeye göre veri sorumlusunun sadece değerlendirme yapması gerektiğini gösterirken, bu değerlendirme sonucunda silme zorunluluğu doğrudan ortaya çıkmaz; bu, kanunun hükümlerini yanlış yorumlamıştır."
+      ],
+      "dogrulanmis_ok": true,
+      "dogrulanmis_cevap": "Cevap: Eski çalışanınızın verilerinin silinmesini istemesi durumunda, veri sorumlusu, 7. madde gereği, bu isteğin doğruluğunu ve işlenmesi gereken sebeplerin ortadan kalkıp kalkmadığını değerlendirerek, ilgili kişinin talebi üzerine verilerin silinmesini ya da yok edilmesini yapmak zorundadır. Bu işlem, kanunun 7. maddesine göre yasal olarak belirlenmiş bir haktır ve veri sorumlusu bu hakkın uygulanmasını sağlamalıdır. Ancak, işlenmesi gereken sebeplerin ortadan kalkması hâlinde, silme işlemi zorunludur; bu durumda veri sorumlusu, talebi karşılayarak verilerin silinmesi ya da yok edilmesiyle ilgili işlemi yapmak zorundadır.\nDayanak: Madde 7",
+      "dogrulama_sure_sn": 39.5
+    },
+    {
+      "soru": "Müşterilerime haber vermeden mağazada kamera kaydı alabilir miyim?",
+      "arama_ok": false,
+      "bulunan": [
+        16,
+        18,
+        3
+      ],
+      "cevap_ok": false,
+      "eksik": [
+        "aydınlat"
+      ],
+      "yasak": [],
+      "sure_sn": 0.5,
+      "cevap": "Cevap: Bu soru KVKK maddeleriyle ilgili görünmüyor.\nDayanak: -",
+      "dogrulama_karari": null,
+      "dogrulama_sorunlari": [],
+      "dogrulanmis_ok": false,
+      "dogrulanmis_cevap": "Cevap: Bu soru KVKK maddeleriyle ilgili görünmüyor.\nDayanak: -",
+      "dogrulama_sure_sn": 0.0
+    },
+    {
+      "soru": "Şirketimizde veri ihlali oldu, kime ve ne zaman bildirmeliyim?",
+      "arama_ok": false,
+      "bulunan": [
+        18,
+        16,
+        14
+      ],
+      "cevap_ok": false,
+      "eksik": [
+        "Kurul",
+        "en kısa sürede"
+      ],
+      "yasak": [],
+      "sure_sn": 20.3,
+      "cevap": "Cevap: Veri ihlali olduğunda, şirketinizin veri sorumlusu olarak belirlenen kişiye bildirim vermelisiniz. Bu bildirim, 9. madde beşinci fıkrasında öngörülen şekilde, veri işlemeye başlamadan önce Veri Sorumluları Siciline kaydolma zorunluluğu kapsamında yer alır. Ancak, veri işlemi sırasında oluşan bir veri ihlali durumunda, bu bildirim, 16. madde 3. fıkrasında belirtilen bilgileri içeren bir bildirimle yapılmalıdır. Bu bildirim, veri işlemeye başlamadan önce yapılması gereken bir işlem olup, ihlal olduğunda hemen yapılmalıdır.\nDayanak: Madde 16, Madde 18",
+      "dogrulama_karari": false,
+      "dogrulama_sorunlari": [
+        "9. madde beşinci fıkrasında öngörülen bildirim yükümlülüğü, veri işlemeye başlamadan önce yapılması gereken bir işlem olarak yanlış aktarılmıştır ve veri ihlali durumunda geçerli değildir.",
+        "16. madde 3. fıkrasında belirtilen bilgilerin veri ihlali durumunda yapılması gereken bir bildirim olarak yanlış ifade edilmiştir.",
+        "Veri işlemeye başlamadan önce yapılması gereken bir işlem olarak bildirim zorunluluğu, veri ihlali durumunda geçerli olmaması gerektiği için maddelerle çelişmektedir."
+      ],
+      "dogrulanmis_ok": false,
+      "dogrulanmis_cevap": "Cevap: Veri ihlali olduğunda, şirketinizin veri sorumlusu olarak belirlenen kişiye hemen bildirim vermelisiniz. Bu bildirim, 16. madde 3. fıkrasında belirtilen bilgileri içermelidir. Bildirim, veri işlemeye başlamadan önce yapılması gereken bir işlem değildir ve ihlali tespit edildikten sonra yapılmalıdır. 9. madde beşinci fıkrasında öngörülen kayıt zorunluluğu, veri işlemeye başlamadan önce uygulanır ve veri ihlali durumunda geçerli değildir.\nDayanak: Madde 16, Madde 18",
+      "dogrulama_sure_sn": 27.4
+    }
+  ]
+}

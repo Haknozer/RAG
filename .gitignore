@@ -1,0 +1,11 @@
+# Python'un otomatik ürettiği geçici dosyalar
+__pycache__/
+*.pyc
+
+# Türetilmiş veri: ingest.py ve embed.py yeniden üretebilir
+data/raw/
+data/processed/*.txt
+*.npy
+
+# Kişisel çalışma talimatları (Claude Code için)
+CLAUDE.md

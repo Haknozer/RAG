@@ -1,0 +1,126 @@
+{
+  "model": "qwen3:4b-instruct",
+  "tarih": "20261215_1603",
+  "sonuclar": [
+    {
+      "soru": "Açık rıza nedir?",
+      "arama_ok": true,
+      "bulunan": [
+        3,
+        5,
+        8
+      ],
+      "cevap_ok": true,
+      "eksik": [],
+      "yasak": [],
+      "sure_sn": 16.8,
+      "cevap": "Cevap: Açık rıza, belirli bir konuya ilişkin, bilgilendirilmeye dayanan ve özgür iradeyle açıklanan rızadır.  \nDayanak: Madde 3/1-a"
+    },
+    {
+      "soru": "Hassas verileri nasıl işleyebilirim?",
+      "arama_ok": true,
+      "bulunan": [
+        6,
+        4,
+        5
+      ],
+      "cevap_ok": true,
+      "eksik": [],
+      "yasak": [],
+      "sure_sn": 21.8,
+      "cevap": "Cevap: Hassas verilerin işlenmesi, kanunun belirlediği özel şartlara bağlıdır. Bu verilerin işlenmesi, ilgili kişinin açık rızası olmak zorunda olmakla birlikte, kanunlarda açıkça öngörülmesi, hayat veya beden bütünlüğünün korunması, hukuki yükümlülüklerin yerine getirilmesi, sağlık hizmetleri, iş ilişkileri veya diğer mevzuat gereklilikleri gibi nedenlerle de mümkündür. İşlenme, belirli, açık ve meşru amaçlarla sınırlı olmalı ve veri sorumlusunun yeterli önlemleri alması gerekir.\n\nDayanak: Madde 6/3-a, Madde 6/3-b, Madde 6/3-c, Madde 6/3-d, Madde 6/3-e, Madde 6/3-f, Madde 6/3-g, Madde 4/2-b, Madde 5/1, Madde 5/2-a, Madde 5/2-b, Madde 5/2-c, Madde 5/2-d, Madde 5/2-e, Madde 5/2-f, Madde 6/4"
+    },
+    {
+      "soru": "Kişisel verileri yurt dışına gönderebilir miyim?",
+      "arama_ok": true,
+      "bulunan": [
+        9,
+        8,
+        6
+      ],
+      "cevap_ok": true,
+      "eksik": [],
+      "yasak": [],
+      "sure_sn": 21.9,
+      "cevap": "Cevap: Evet, kişisel verilerin yurt dışına gönderebilirsiniz, ancak belirtilen şartlardan birinin varlığına bağlıdır. Bu şartlar arasında, yeterlilik kararı bulunması, uygun güvencelerin sağlanması (örneğin standart sözleşme, yazılı taahhütname, kamu anlaşmaları vs.) veya ilgili kişinin açık rızasının olması gibi durumlar yer alır. Ayrıca, özel nitelikli verilerin işlenmesi yasaktır, ancak belirli hallerde (örneğin sağlık hizmetleri, kamu hukukuna bağlı faaliyetler, hayat veya beden bütünlüğünün korunması) izin verilir.\n\nDayanak: Madde 9/1, Madde 9/4, Madde 9/6, Madde 8/1, Madde 6/3, Madde 6/4"
+    },
+    {
+      "soru": "Verilerim sızdırılırsa şirkete ne ceza verilir?",
+      "arama_ok": true,
+      "bulunan": [
+        18,
+        9,
+        17
+      ],
+      "cevap_ok": false,
+      "eksik": [
+        "15.000",
+        "1.000.000"
+      ],
+      "yasak": [
+        "100.000"
+      ],
+      "sure_sn": 18.4,
+      "cevap": "Cevap: Veriler sızdırılırsa, Madde 18’de belirtilen idari para cezası uygulanır. Bu ceza, 5.000 TL’den 100.000 TL’ye kadar olabilir, veri güvenliği yükümlülüğüne aykırı hareket edenlere uygulanır. Şirketler için bu ceza, Madde 18/1-b ve Madde 18/1-ç gibi maddelerde belirtilen yükümlülüklerin yerine getirilmesi hâlinde uygulanır.\n\nDayanak: Madde 18/1-b, Madde 18/1-ç"
+    },
+    {
+      "soru": "Çalışanımın verilerini ne kadar süre saklayabilirim?",
+      "arama_ok": true,
+      "bulunan": [
+        4,
+        6
+      ],
+      "cevap_ok": true,
+      "eksik": [],
+      "yasak": [],
+      "sure_sn": 10.9,
+      "cevap": "Cevap: Çalışanın verilerinin saklanması, işlendiği amaçla bağlantılı, sınırlı ve ölçülü olma ilkesine uygun olarak, ilgili mevzuatta öngörülen veya işlendikleri amaç için gerekli olan süre kadar muhafaza edilir. Bu süre, işin doğasına ve amaçlarına göre belirlenir ve verilerin işlenme amaçları ile sınırlıdır.\n\nDayanak: Madde 4/ç, Madde 6/3-g"
+    },
+    {
+      "soru": "Eski çalışanım verilerinin silinmesini istiyor, silmek zorunda mıyım?",
+      "arama_ok": true,
+      "bulunan": [
+        7,
+        11,
+        6
+      ],
+      "cevap_ok": true,
+      "eksik": [],
+      "yasak": [],
+      "sure_sn": 15.3,
+      "cevap": "Cevap: Eski çalışanınızın verilerinin silinmesini istiyor olması durumunda, sizin silmek zorunda olduğunuz anlamına gelmez. Bu işlem, işlenmesi gereken sebeplerin ortadan kalkması hâlinde veya ilgili kişinin talebi üzerine yapılır. Kanunun Madde 7’de belirttiği gibi, veri sorumlusu, kişisel verilerin silinmesi, yok edilmesi veya anonim hâle getirilmesiyle ilgili olarak, ilgili kişinin talebi üzerine bu işlemi yapmak zorundadır. Ancak bu işlem, veri işlenmesinin sebeplerinin ortadan kalkmasıyla veya kişinin açık rızasıyla değil, kanunun belirlediği şartlara bağlıdır.\n\nDayanak: Madde 7/1"
+    },
+    {
+      "soru": "Müşterilerime haber vermeden mağazada kamera kaydı alabilir miyim?",
+      "arama_ok": false,
+      "bulunan": [
+        16,
+        18,
+        3
+      ],
+      "cevap_ok": false,
+      "eksik": [
+        "aydınlat"
+      ],
+      "yasak": [],
+      "sure_sn": 0.1,
+      "cevap": "Bu soru KVKK maddeleriyle ilgili görünmüyor."
+    },
+    {
+      "soru": "Şirketimizde veri ihlali oldu, kime ve ne zaman bildirmeliyim?",
+      "arama_ok": false,
+      "bulunan": [
+        18,
+        16,
+        14
+      ],
+      "cevap_ok": false,
+      "eksik": [
+        "en kısa sürede"
+      ],
+      "yasak": [],
+      "sure_sn": 15.1,
+      "cevap": "Cevap: Veri ihlali olduğunda, 16. maddeye göre kişisel verileri işleyen şirketler, Veri Sorumluları Siciline kaydolmak zorundadır. Bu nedenle, veri ihlali durumunda, 16. madde 3. fıkrasında belirtilen bilgileri içeren bir bildirimle Veri Sorumluları Siciline kayıt başvurusu yapılmalıdır. Ayrıca, 14. madde 1. fıkrasına göre, veri sorumlusunun cevabını öğrendiği tarihten itibaren 30 gün içinde, ya da başvuru tarihinden itibaren en fazla 60 gün içinde Kurula şikâyet yapılabilir.  \n\nDayanak: Madde 16/3; Madde 14/1"
+    }
+  ]
+}

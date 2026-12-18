@@ -1,0 +1,6 @@
+# torch bilerek yok: Colab'da GPU'lu sürümü hazır geliyor; buraya yazarsak
+# yereldeki CPU sürümünü (+cpu) kurup GPU desteğini bozabilir.
+requests>=2.34
+pypdf>=7.3
+numpy>=2.5
+sentence-transformers>=6.3

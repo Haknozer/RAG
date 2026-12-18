@@ -1,0 +1,50 @@
+[
+  {
+    "soru": "Açık rıza nedir?",
+    "beklenen_madde": [3],
+    "cevapta_olmali": ["özgür irade"],
+    "cevapta_olmamali": []
+  },
+  {
+    "soru": "Hassas verileri nasıl işleyebilirim?",
+    "beklenen_madde": [6],
+    "cevapta_olmali": ["açık rıza"],
+    "cevapta_olmamali": []
+  },
+  {
+    "soru": "Kişisel verileri yurt dışına gönderebilir miyim?",
+    "beklenen_madde": [9],
+    "cevapta_olmali": ["yeterlilik"],
+    "cevapta_olmamali": []
+  },
+  {
+    "soru": "Verilerim sızdırılırsa şirkete ne ceza verilir?",
+    "beklenen_madde": [18],
+    "cevapta_olmali": ["15.000", "1.000.000"],
+    "cevapta_olmamali": ["100.000"]
+  },
+  {
+    "soru": "Çalışanımın verilerini ne kadar süre saklayabilirim?",
+    "beklenen_madde": [4, 7],
+    "cevapta_olmali": ["amaç"],
+    "cevapta_olmamali": ["yıl"]
+  },
+  {
+    "soru": "Eski çalışanım verilerinin silinmesini istiyor, silmek zorunda mıyım?",
+    "beklenen_madde": [7, 11, 13],
+    "cevapta_olmali": ["ortadan kalk"],
+    "cevapta_olmamali": []
+  },
+  {
+    "soru": "Müşterilerime haber vermeden mağazada kamera kaydı alabilir miyim?",
+    "beklenen_madde": [10],
+    "cevapta_olmali": ["aydınlat"],
+    "cevapta_olmamali": []
+  },
+  {
+    "soru": "Şirketimizde veri ihlali oldu, kime ve ne zaman bildirmeliyim?",
+    "beklenen_madde": [12],
+    "cevapta_olmali": ["Kurul", "en kısa sürede"],
+    "cevapta_olmamali": ["72"]
+  }
+]
